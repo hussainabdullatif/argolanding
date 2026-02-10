@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+@theme {
+  /* Use the exact name you used in your JSX */
+  --color-argo-black: #1e1e2e;
+  --color-argo-purple: #56498e;
+}
